@@ -1,0 +1,48 @@
+## FINAL SOURCE CODE SETUP
+
+- Kindly follow the following instruction to setup the final source code, down below, there is Setup video you must watch till the end to understand what you have got and how to run the project
+
+# Setup Vudeo Link
+
+- URL: https://youtu.be/HLQttFxYfKk?si=s09pSvw7oQfyqWHB
+
+📌 Timestamps
+00:00:00 ➤ Introduction
+00:00:27 ➤ Overview
+00:06:07 ➤ Features Demo
+00:17:25 ➤ Mobile Support
+00:18:44 ➤ Starter File
+00:19:48 ➤ Final Source Code
+00:31:17 ➤ Enviroment Veriables
+00:42:15 ➤ Installation
+00:43:04 ➤ Testing Live
+00:46:34 ➤ Hostinger Deployment
+
+
+####  Hostinger Deployment Online
+
+```
+  WATCH: Hostinger
+  Get : Discount 75%
+  URL: https://www.hostg.xyz/aff_c?offer_id=6&aff_id=139422
+```
+
+####  WATCH THIS ERC20 TOKEN CREATOR COMPLETE PROJECT
+
+```
+  TITLE: ERC20 TOKEN CREATOR
+  SOURCE CODE : https://www.theblockchaincoders.com/sourceCode/erc20-token-creator-online-tool
+  COMPLETE PROJECT: https://youtu.be/UuZUMXT_dQo
+  FINAL CODE SETUP: https://youtu.be/U72vty8dBvg?si=hWq_fq0eYf4Ezu24
+```
+
+
+## Support EmailID
+
+- EmailID: theblockchaincoders@gmail.com
+
+- If you have any question related to the project, kindly connect to this emailID: (theblockchaincoders@gmail.com) for any help, In the email kindly provide the follow details about the project and your purchased emailID Likes
+
+1. EmailID: Which you have used when you bought the code
+2. Share Project URL: 
+3. Screenshot / Screen recording of error : Error which you are facing
